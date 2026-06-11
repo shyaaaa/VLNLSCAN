@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - VULN.SCAN</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.iconify.design/iconify-icon/1.0.8/iconify-icon.min.js"></script>
+</head>
+<body class="bg-[#f2f2f2]">
+  <!-- NAVIGATION BAR -->
+  <nav class="fixed top-0 w-full h-20 bg-[#f2f2f2]/90 backdrop-blur-md z-50 flex items-center justify-between px-12 border-b border-black/5">
+    <div class="flex items-center gap-8">
+      <a href="index.html" class="clash-display text-2xl tracking-tighter">VULN.<span class="text-[#1B5E3F]">SCAN</span></a>
+      <div class="hidden md:flex gap-8">
+        <a href="index.html" class="nav-link tracking-widest">Home</a>
+        <a href="scanner.html" class="nav-link tracking-widest">Scanner</a>
+        <a href="dashboard.html" class="nav-link tracking-widest font-bold">Dashboard</a>
+        <a href="report.html" class="nav-link tracking-widest">Report</a>
+        <a href="methodology.html" class="nav-link tracking-widest">Methodology</a>
+      </div>
+    </div>
+    <a href="#" class="pill-button px-6 py-2 text-sm uppercase tracking-widest font-bold">Get Access</a>
+  </nav>
+
+  <!-- DASHBOARD HEADER -->
+  <section class="pt-32 pb-12 px-12 bg-white border-b border-black/5">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex justify-between items-start">
+        <div>
+          <h1 class="clash-display text-5xl uppercase font-bold tracking-tighter mb-3">Analytics Dashboard</h1>
+          <p class="text-[#838282] text-lg">Real-time vulnerability metrics and security posture overview</p>
+        </div>
+        <button class="bg-[#1B5E3F] text-white px-6 py-3 rounded-full font-bold uppercase tracking-widest text-xs hover:scale-105 transition-transform">Export Report</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- METRICS GRID -->
+  <section class="py-12 px-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+        <!-- Metric Card 1 -->
+        <div class="bg-white p-8 rounded-xl border border-black/5 space-y-4 hover:border-[#1B5E3F]/20 transition-colors">
+          <div class="flex justify-between items-start">
+            <div>
+              <p class="text-[#b6b5b5] text-xs uppercase tracking-widest font-bold mb-2">Critical Issues</p>
+              <h3 class="clash-display text-4xl font-bold">24</h3>
+            </div>
+            <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center">
+              <iconify-icon icon="lucide:alert-circle" class="text-2xl text-red-600"></iconify-icon>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-black/5">
+            <p class="text-[#838282] text-xs">+3 since yesterday</p>
+          </div>
+        </div>
+
+        <!-- Metric Card 2 -->
+        <div class="bg-white p-8 rounded-xl border border-black/5 space-y-4 hover:border-[#1B5E3F]/20 transition-colors">
+          <div class="flex justify-between items-start">
+            <div>
+              <p class="text-[#b6b5b5] text-xs uppercase tracking-widest font-bold mb-2">High Risk</p>
+              <h3 class="clash-display text-4xl font-bold">78</h3>
+            </div>
+            <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center">
+              <iconify-icon icon="lucide:triangle-alert" class="text-2xl text-orange-600"></iconify-icon>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-black/5">
+            <p class="text-[#838282] text-xs">-5 this week</p>
+          </div>
+        </div>
+
+        <!-- Metric Card 3 -->
+        <div class="bg-white p-8 rounded-xl border border-black/5 space-y-4 hover:border-[#1B5E3F]/20 transition-colors">
+          <div class="flex justify-between items-start">
+            <div>
+              <p class="text-[#b6b5b5] text-xs uppercase tracking-widest font-bold mb-2">Compliance Rate</p>
+              <h3 class="clash-display text-4xl font-bold">94%</h3>
+            </div>
+            <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
+              <iconify-icon icon="lucide:check-circle" class="text-2xl text-green-600"></iconify-icon>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-black/5">
+            <p class="text-[#838282] text-xs">+2% improvement</p>
+          </div>
+        </div>
+
+        <!-- Metric Card 4 -->
+        <div class="bg-white p-8 rounded-xl border border-black/5 space-y-4 hover:border-[#1B5E3F]/20 transition-colors">
+          <div class="flex justify-between items-start">
+            <div>
+              <p class="text-[#b6b5b5] text-xs uppercase tracking-widest font-bold mb-2">Assets Scanned</p>
+              <h3 class="clash-display text-4xl font-bold">1,240</h3>
+            </div>
+            <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
+              <iconify-icon icon="lucide:shield" class="text-2xl text-blue-600"></iconify-icon>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-black/5">
+            <p class="text-[#838282] text-xs">+120 this month</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARTS SECTION -->
+  <section class="py-12 px-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Vulnerability Trend Chart -->
+        <div class="bg-white p-12 rounded-xl border border-black/5">
+          <h3 class="clash-display text-2xl uppercase tracking-tighter mb-8">Vulnerability Trend</h3>
+          <div class="space-y-6">
+            <div>
+              <div class="flex justify-between mb-2">
+                <span class="text-sm text-[#838282]">Critical</span>
+                <span class="text-sm font-bold">24</span>
+              </div>
+              <div class="w-full h-2 bg-[#f2f2f2] rounded-full overflow-hidden">
+                <div class="h-full w-3/12 bg-red-500 rounded-full"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span class="text-sm text-[#838282]">High</span>
+                <span class="text-sm font-bold">78</span>
+              </div>
+              <div class="w-full h-2 bg-[#f2f2f2] rounded-full overflow-hidden">
+                <div class="h-full w-5/12 bg-orange-500 rounded-full"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span class="text-sm text-[#838282]">Medium</span>
+                <span class="text-sm font-bold">142</span>
+              </div>
+              <div class="w-full h-2 bg-[#f2f2f2] rounded-full overflow-hidden">
+                <div class="h-full w-8/12 bg-yellow-500 rounded-full"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span class="text-sm text-[#838282]">Low</span>
+                <span class="text-sm font-bold">324</span>
+              </div>
+              <div class="w-full h-2 bg-[#f2f2f2] rounded-full overflow-hidden">
+                <div class="h-full w-full bg-[#1B5E3F] rounded-full"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Remediation Status Chart -->
+        <div class="bg-white p-12 rounded-xl border border-black/5">
+          <h3 class="clash-display text-2xl uppercase tracking-tighter mb-8">Remediation Status</h3>
+          <div class="space-y-6">
+            <div>
+              <div class="flex justify-between mb-2">
+                <span class="text-sm text-[#838282]">Resolved</span>
+                <span class="text-sm font-bold">312</span>
+              </div>
+              <div class="w-full h-2 bg-[#f2f2f2] rounded-full overflow-hidden">
+                <div class="h-full w-7/12 bg-[#1B5E3F] rounded-full"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span class="text-sm text-[#838282]">In Progress</span>
+                <span class="text-sm font-bold">156</span>
+              </div>
+              <div class="w-full h-2 bg-[#f2f2f2] rounded-full overflow-hidden">
+                <div class="h-full w-3/12 bg-blue-500 rounded-full"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span class="text-sm text-[#838282]">Not Started</span>
+                <span class="text-sm font-bold">64</span>
+              </div>
+              <div class="w-full h-2 bg-[#f2f2f2] rounded-full overflow-hidden">
+                <div class="h-full w-1/12 bg-gray-400 rounded-full"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECENT SCANS TABLE -->
+  <section class="py-12 px-12 pb-32">
+    <div class="max-w-7xl mx-auto">
+      <h3 class="clash-display text-2xl uppercase tracking-tighter mb-8">Recent Scans</h3>
+      <div class="bg-white rounded-xl border border-black/5 overflow-hidden">
+        <table class="w-full">
+          <thead class="bg-[#f9f9f9] border-b border-black/5">
+            <tr>
+              <th class="px-8 py-4 text-left text-xs font-bold uppercase tracking-widest text-[#838282]">Asset</th>
+              <th class="px-8 py-4 text-left text-xs font-bold uppercase tracking-widest text-[#838282]">Status</th>
+              <th class="px-8 py-4 text-left text-xs font-bold uppercase tracking-widest text-[#838282]">Vulnerabilities</th>
+              <th class="px-8 py-4 text-left text-xs font-bold uppercase tracking-widest text-[#838282]">Last Scanned</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-black/5 hover:bg-[#f9f9f9] transition-colors">
+              <td class="px-8 py-4 text-sm">api.production.cloud</td>
+              <td class="px-8 py-4 text-sm"><span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold">Secure</span></td>
+              <td class="px-8 py-4 text-sm">0 Critical, 2 High</td>
+              <td class="px-8 py-4 text-sm text-[#838282]">2 hours ago</td>
+            </tr>
+            <tr class="border-b border-black/5 hover:bg-[#f9f9f9] transition-colors">
+              <td class="px-8 py-4 text-sm">database.prod.internal</td>
+              <td class="px-8 py-4 text-sm"><span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-xs font-bold">At Risk</span></td>
+              <td class="px-8 py-4 text-sm">5 Critical, 12 High</td>
+              <td class="px-8 py-4 text-sm text-[#838282]">4 hours ago</td>
+            </tr>
+            <tr class="border-b border-black/5 hover:bg-[#f9f9f9] transition-colors">
+              <td class="px-8 py-4 text-sm">cdn.assets.global</td>
+              <td class="px-8 py-4 text-sm"><span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-xs font-bold">Caution</span></td>
+              <td class="px-8 py-4 text-sm">1 Critical, 8 Medium</td>
+              <td class="px-8 py-4 text-sm text-[#838282]">6 hours ago</td>
+            </tr>
+            <tr class="hover:bg-[#f9f9f9] transition-colors">
+              <td class="px-8 py-4 text-sm">mobile.app.staging</td>
+              <td class="px-8 py-4 text-sm"><span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold">Secure</span></td>
+              <td class="px-8 py-4 text-sm">0 Critical, 0 High</td>
+              <td class="px-8 py-4 text-sm text-[#838282]">8 hours ago</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#1e1e1e] text-[#f6f6f6] py-24 px-12 border-t border-white/5">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-16 mb-24">
+      <div class="space-y-6">
+        <a href="index.html" class="clash-display text-3xl uppercase tracking-tighter">VULN.<span class="text-[#1B5E3F]">SCAN</span></a>
+        <p class="text-sm text-[#f6f6f6]/60 leading-relaxed">The industry standard for rapid security assessments and continuous compliance monitoring.</p>
+        <div class="flex gap-4">
+          <a href="#" class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#1B5E3F] transition-all">
+            <iconify-icon icon="mdi:twitter"></iconify-icon>
+          </a>
+          <a href="#" class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#1B5E3F] transition-all">
+            <iconify-icon icon="mdi:linkedin"></iconify-icon>
+          </a>
+        </div>
+      </div>
+      <div class="space-y-6">
+        <h5 class="text-xs font-bold uppercase tracking-widest text-[#1B5E3F]">Navigation</h5>
+        <ul class="space-y-4 text-sm text-[#f6f6f6]/60 font-medium">
+          <li><a href="index.html" class="hover:text-white transition-colors">Home Overview</a></li>
+          <li><a href="dashboard.html" class="hover:text-white transition-colors">Enterprise Pricing</a></li>
+          <li><a href="scanner.html" class="hover:text-white transition-colors">Technical Docs</a></li>
+          <li><a href="methodology.html" class="hover:text-white transition-colors">Security Insights</a></li>
+        </ul>
+      </div>
+      <div class="space-y-6">
+        <h5 class="text-xs font-bold uppercase tracking-widest text-[#1B5E3F]">Resources</h5>
+        <ul class="space-y-4 text-sm text-[#f6f6f6]/60 font-medium">
+          <li><a href="#" class="hover:text-white transition-colors">System Status</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">API Reference</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Vulnerability Policy</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Whitepapers</a></li>
+        </ul>
+      </div>
+      <div class="space-y-6">
+        <h5 class="text-xs font-bold uppercase tracking-widest text-[#1B5E3F]">Contact</h5>
+        <p class="text-sm text-[#f6f6f6]/60">Delhi, India<br/></p>
+        <div class="pt-4">
+          <a href="#" class="bg-white text-black px-6 py-3 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-[#1B5E3F] hover:text-white transition-all">Request Demo</a>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto pt-8 border-t border-white/5 flex justify-between items-center text-[10px] uppercase tracking-widest font-bold text-[#f6f6f6]/30">
+      <p>© 2024 VULN.SCAN LTD. ALL RIGHTS RESERVED.</p>
+      <div class="flex gap-8">
+        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</body>
+</html>
